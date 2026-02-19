@@ -125,3 +125,4 @@ function removeOrder(index) {
 window.addEventListener('DOMContentLoaded', () => {
     displayOrders();
 });
+
